@@ -1,0 +1,12 @@
+[package]
+name = "ftlx-demo"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+ftlx = { path = "../ftlx" }
+
+[build-dependencies]
+ftlx-build = { path = "../ftlx-build" }

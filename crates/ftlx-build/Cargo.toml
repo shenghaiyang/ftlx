@@ -6,7 +6,18 @@ rust-version.workspace = true
 authors.workspace = true
 repository.workspace = true
 readme.workspace = true
+categories.workspace = true
+keywords.workspace = true
 license = "MIT OR Apache-2.0"
 description = "Generate Rust code from Fluent localization files."
 
 [dependencies]
+fluent-syntax.workspace = true
+heck.workspace = true
+icu_locale.workspace = true
+icu_plurals.workspace = true
+prettyplease.workspace = true
+proc-macro2.workspace = true
+thiserror.workspace = true
+quote.workspace = true
+syn.workspace = true

@@ -6,7 +6,14 @@ rust-version.workspace = true
 authors.workspace = true
 repository.workspace = true
 readme.workspace = true
+categories.workspace = true
+keywords.workspace = true
 license = "MIT OR Apache-2.0"
 description = "A Fluent localization implementation for the Rust Language."
 
 [dependencies]
+fixed_decimal.workspace = true
+icu_locale.workspace = true
+icu_plurals.workspace = true
+itoa.workspace = true
+zmij.workspace = true
