@@ -1,0 +1,12 @@
+[package]
+name = "ftlx-build"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+repository.workspace = true
+readme.workspace = true
+license = "MIT OR Apache-2.0"
+description = "Generate Rust code from Fluent localization files."
+
+[dependencies]
